@@ -5,7 +5,7 @@ import ocwa
 wrapper = ocwa.Wrapper(api_token=None, slack_url=None)
 page = wrapper.createPage(id, called_attrs=SINGLE_ATTRS)
 ```
-_Note: SINGLE_ATTRS is the variable name for the Single Attributes List._
+_Note: SINGLE_ATTRS is the variable name for the [Single Attributes List](https://github.com/ourcanadian/ocwa-wrapper/wiki/Single-Attributes-List)._
 
 ### Get Methods
 | function | returns | description |
