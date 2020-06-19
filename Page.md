@@ -1,4 +1,4 @@
-Instantiate a `Wrapper` in order to create a `Page` object.
+Instantiate a `Wrapper` ([read here](https://github.com/ourcanadian/ocwa-wrapper/wiki/Wrapper)) in order to create a `Page` object.
 ```python
 import ocwa
 
