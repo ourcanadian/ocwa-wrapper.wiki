@@ -13,7 +13,7 @@ attrs = [
   'title'
 ]
 # fetch a Page Object (id=2) with access to the `authorName`, `content`, and `title`
-page = write.createPage(2, attrs)
+page = wrapper.createPage(2, attrs)
 ```
 
 ### Create Content
@@ -21,7 +21,7 @@ With an API Token you can get a lot of information from a page's content by usin
 
 ```python
 # fetch a Content Object for page with id=2
-content = write.createContent(2)
+content = wrapper.createContent(2)
 ```
 
 ### Send Query
@@ -55,7 +55,7 @@ attrs = [
   'title'
 ]
 # fetch a JSON response returning the `authorName`, `content`, and `title` of page with id=2
-response = write.sendSingleQuery(2, attrs)
+response = wrapper.sendSingleQuery(2, attrs)
 ```
 
 ### Slack
