@@ -1,0 +1,70 @@
+Instantiate a wrapper in order to be able send queries or slack messages.
+```python
+wrapper = ocwa.Wrapper(api_token=None, slack_url=None)
+```
+
+### Create Page
+With an API Token you can get a lot of information from a single page by using a Single Query. This function streamlines that by only needing an `id` to fetch a page, and you can narrow down what attributes you want. Look at the Single Attributes List to see all your options. Rather than getting a JSON response, you will get back a Page Object.
+
+```python
+attrs = [
+  'authorName',
+  'content',
+  'title'
+]
+# fetch a Page Object (id=2) with access to the `authorName`, `content`, and `title`
+page = write.createPage(2, attrs)
+```
+
+### Create Content
+With an API Token you can get a lot of information from a page's content by using a Single Query. This function streamlines that by only needing an `id` to fetch a page's important information. Rather than getting a JSON response, you will get back a Content Object.
+
+```python
+# fetch a Content Object for page with id=2
+content = write.createContent(2)
+```
+
+### Send Query
+Without an API Token, this is the only function that will work for you. This allows you to send basic [GraphQL](https://graphql.org/) queries to the wiki, something you can practice on the [Requarks playground](https://docs.requarks.io/graphql). 
+
+```python
+query = {
+  "query": '''
+    {
+      pages {
+        list {
+          id
+          path
+          title
+        } 
+      }
+    }
+  '''
+}
+
+response = wrapper.sendQuery(query)
+```
+
+### Send Single Query
+With an API Token you can get a lot of information from a single page by using a Single Query. This function streamlines that by only needing an `id` to fetch a page, and you can narrow down what attributes you want. Look at the Single Attributes List to see all your options.
+
+```python
+attrs = [
+  'authorName',
+  'content',
+  'title'
+]
+# fetch a JSON response returning the `authorName`, `content`, and `title` of page with id=2
+response = write.sendSingleQuery(2, attrs)
+```
+
+### Slack
+With a Slack Webhook Url you can send messages directly to the Slack. Be careful with some symbols in the message, we currently don't account for things like quotation marks, which can break the curl command.
+
+```
+wrapper.slack("Hello World")
+```
+
+
+
+
