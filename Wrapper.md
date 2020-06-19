@@ -8,7 +8,7 @@ wrapper = ocwa.Wrapper(api_token=None, slack_url=None)
 ### Create Page
 `createPage()` returns a [Page()](https://github.com/ourcanadian/ocwa-wrapper/wiki/Page)
  
-With an API Token you can get a lot of information from a single page by using a Single Query. This function streamlines that by only needing an `id` to fetch a page, and you can narrow down what attributes you want. Look at the [Single Attributes List]((https://github.com/ourcanadian/ocwa-wrapper/wiki/singleattributelist)) to see all your options.
+With an API Token you can get a lot of information from a single page by using a Single Query. This function streamlines that by only needing an `id` to fetch a page, and you can narrow down what attributes you want. Look at the [Single Attributes List]((https://github.com/ourcanadian/ocwa-wrapper/wiki/Single-Attributes-List)) to see all your options.
 
 ```python
 attrs = [
@@ -54,9 +54,9 @@ response = wrapper.sendQuery(query)
 ```
 
 ### Send Single Query
-`sendSingleQuery()` returns a [response](https://github.com/ourcanadian/ocwa-wrapper/wiki/response)  
+`sendSingleQuery()` returns a [response](https://github.com/ourcanadian/ocwa-wrapper/wiki/Response)  
 
-With an API Token you can get a lot of information from a single page by using a Single Query. This function streamlines that by only needing an `id` to fetch a page, and you can narrow down what attributes you want. Look at the [Single Attributes List]((https://github.com/ourcanadian/ocwa-wrapper/wiki/singleattributelist)) to see all your options.
+With an API Token you can get a lot of information from a single page by using a Single Query. This function streamlines that by only needing an `id` to fetch a page, and you can narrow down what attributes you want. Look at the [Single Attributes List]((https://github.com/ourcanadian/ocwa-wrapper/wiki/Single-Attributes-List)) to see all your options.
 
 ```python
 attrs = [
